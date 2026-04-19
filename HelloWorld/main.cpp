@@ -9,7 +9,7 @@
 
 int main() {
     // insert code here...
-    std::println("Hello, Beautiful World of C++23!");
+    std::println("Hello, Beautiful World of C++26!");
     return 0;
 }
 
